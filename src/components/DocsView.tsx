@@ -9,7 +9,7 @@ export function DocsView() {
         <div>
           <h2 className="text-xl font-bold text-[#1a1815]">Project Deliverables & Documentation</h2>
           <p className="mt-1 text-sm text-[#6c655d]">
-            Complete documentation artifacts required for the Mutual Fund FAQs (Facts-Only Q&A) submission.
+            Complete documentation for the facts-only mutual fund Q&A assistant.
           </p>
         </div>
 

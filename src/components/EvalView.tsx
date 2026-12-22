@@ -63,7 +63,7 @@ export function EvalView() {
         <div>
           <h2 className="text-xl font-bold text-[#1a1815]">Golden Evaluation Suite</h2>
           <p className="mt-1 text-sm text-[#6c655d]">
-            40 benchmark test cases covering all 13 policy rows from the Milestone brief and CLAUDE.md.
+            40 benchmark test cases covering all 13 policy rows in CLAUDE.md.
             Fact cases dynamically assert against <code>data/facts.json</code>, never against static hardcoded figures.
           </p>
         </div>
